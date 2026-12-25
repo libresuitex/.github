@@ -38,4 +38,4 @@ Once the demo is running, open **Owner → Settings → Set up your shop** to ch
 
 [![The owner previews a green theme and a new shop name in the appearance editor](media/wizard.webp)](media/wizard.webp)
 
-[Try the local demo](https://github.com/libresuitex/urban-cuts-kabacan-reservation-system#run-the-demo) · [Read the shop setup guide](https://github.com/libresuitex/urban-cuts-kabacan-reservation-system/blob/main/docs/shop-setup.md) · [Share an idea](https://github.com/libresuitex/.github/issues/new)
+[Try the local demo](https://github.com/libresuitex/urban-cuts#run-the-demo) · [Read the shop setup guide](https://github.com/libresuitex/urban-cuts/blob/main/docs/shop-setup.md) · [Share an idea](https://github.com/libresuitex/.github/issues/new)

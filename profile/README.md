@@ -10,7 +10,7 @@
 <p align="center">
   <strong><a href="https://github.com/libresuitex/.github/raw/refs/heads/main/media/LibreSuiteX.mp4">▶ Download the trailer with sound</a></strong> &nbsp; · &nbsp;
   <a href="https://github.com/libresuitex/.github/blob/main/tour.md">Read the tour</a> &nbsp; · &nbsp;
-  <a href="https://github.com/libresuitex/urban-cuts-kabacan-reservation-system#run-the-demo">Try Urban Cuts</a>
+  <a href="https://github.com/libresuitex/urban-cuts#run-the-demo">Try Urban Cuts</a>
 </p>
 
 ## Welcome to LibreSuiteX
@@ -28,7 +28,7 @@ A customer picks a haircut, a barber and a time. At the front desk, the team see
   <a href="https://raw.githubusercontent.com/libresuitex/.github/main/media/agenda.webp"><img width="49%" alt="Front desk agenda showing booking times, barbers and assigned chairs" src="https://raw.githubusercontent.com/libresuitex/.github/main/media/agenda.webp"></a>
 </p>
 
-[**See a booking in pictures**](https://github.com/libresuitex/.github/blob/main/tour.md#one-booking-from-start-to-finish) &nbsp; · &nbsp; [View source code](https://github.com/libresuitex/urban-cuts-kabacan-reservation-system) &nbsp; · &nbsp; [Set up a demo shop](https://github.com/libresuitex/urban-cuts-kabacan-reservation-system/blob/main/docs/shop-setup.md)
+[**See a booking in pictures**](https://github.com/libresuitex/.github/blob/main/tour.md#one-booking-from-start-to-finish) &nbsp; · &nbsp; [View source code](https://github.com/libresuitex/urban-cuts) &nbsp; · &nbsp; [Set up a demo shop](https://github.com/libresuitex/urban-cuts/blob/main/docs/shop-setup.md)
 
 ### Coming soon
 
@@ -44,7 +44,7 @@ A customer picks a haircut, a barber and a time. At the front desk, the team see
 
 ### What takes the most time in your shop?
 
-[**Tell us about it**](https://github.com/libresuitex/.github/issues/new?title=An%20idea%20for%20my%20shop). A short example from your workday is enough. If you’d like to test, write guides or contribute code, [start here](https://github.com/libresuitex/urban-cuts-kabacan-reservation-system/blob/main/CONTRIBUTING.md).
+[**Tell us about it**](https://github.com/libresuitex/.github/issues/new?title=An%20idea%20for%20my%20shop). A short example from your workday is enough. If you’d like to test, write guides or contribute code, [start here](https://github.com/libresuitex/urban-cuts/blob/main/CONTRIBUTING.md).
 
 <p align="center">
   <a href="https://github.com/libresuitex/.github/tree/main/brand"><img alt="LibreSuiteX logo" width="44" src="https://raw.githubusercontent.com/libresuitex/.github/main/brand/libresuitex.png"></a><br>

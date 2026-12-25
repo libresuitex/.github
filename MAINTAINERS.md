@@ -9,3 +9,9 @@ From the root of this repository, run `node tools/check.mjs` with Node.js 22 or 
 3. In [Authentication security](https://github.com/organizations/libresuitex/settings/security), require two-factor authentication and review GitHub’s impact summary before saving. Run the check again.
 
 [GitHub’s enforcement guide](https://docs.github.com/en/organizations/keeping-your-organization-secure/managing-two-factor-authentication-for-your-organization/requiring-two-factor-authentication-in-your-organization)
+
+## Protect history
+
+Use an active repository ruleset on the default branch with deletion and force pushes blocked. Keep ordinary pushes available to maintainers. No mandatory second reviewer is needed. Check `git status`, review the diff and run the relevant tests first. Outside contributors use a fork and a pull request.
+
+Undo a mistake with a new revert commit. Never rewrite shared history to correct a typo. Preserve original authors and coauthor trailers.

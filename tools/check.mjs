@@ -24,3 +24,14 @@ function check(name, test) {
 
 check('Organization requires two-factor authentication', () =>
   api(`orgs/${org}`).two_factor_requirement_enabled)
+
+const repos = api(`orgs/${org}/repos?type=public&per_page=100`, '--paginate', '--slurp')
+  .flat().filter(repo => !repo.archived)
+if (!repos.length) throw new Error('No active public projects found')
+for (const repo of repos) {
+  const path = `repos/${repo.full_name}`
+  check(`${repo.name} protects the default branch from deletion and force pushes`, () => {
+    const rules = api(`${path}/rules/branches/${encodeURIComponent(repo.default_branch)}`)
+    return ['deletion', 'non_fast_forward'].every(type => rules.some(rule => rule.type === type))
+  })
+}

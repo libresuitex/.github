@@ -22,4 +22,4 @@ Use short lowercase names with words separated by a hyphen, such as [urban-cuts]
 
 In the GitHub description, say who the product serves and what it helps them do. Keep setup details in the README. When renaming a project, update links in both repositories and verify the original commits and redirects before announcing the change.
 
-[Contribute](CONTRIBUTING.md) · [Maintainer checks](MAINTAINERS.md)
+[Contribute](CONTRIBUTING.md) · [Community standards](CODE_OF_CONDUCT.md) · [Maintainer checks](MAINTAINERS.md)

@@ -42,4 +42,11 @@ for (const repo of repos) {
     const settings = api(`${path}/automated-security-fixes`)
     return settings.enabled && !settings.paused
   })
+  const protection = repo.security_and_analysis
+  for (const key of ['secret_scanning', 'secret_scanning_push_protection']) {
+    check(`${repo.name} ${key.replaceAll('_', ' ')}`, () => {
+      const status = protection?.[key]?.status
+      return status && status === 'enabled'
+    })
+  }
 }

@@ -23,3 +23,7 @@ On each new public project, enable the dependency graph and Dependabot alerts un
 ## Review dependency fixes
 
 Enable Dependabot security updates on each new project. These propose pull requests for eligible fixes. Inspect the dependency diff and test results before merging. If GitHub cannot propose a patch, check the advisory and test the smallest compatible update manually. Never treat a bot proposal as permission to publish a release.
+
+## Keep secrets out of Git
+
+Enable secret scanning and push protection before the first project push. Keep real credentials in private settings. Use invented examples in tests and guides. When a push is blocked, inspect the flagged change locally. Revoke and replace any exposed secret before removing it. Avoid posting the credential in a report or bypassing the block.

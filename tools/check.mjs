@@ -40,6 +40,8 @@ try {
 if (!repos.length) throw new Error('No active public projects found')
 for (const repo of repos) {
   const path = `repos/${repo.full_name}`
+  check(`${repo.name} project topics`, () =>
+    ["libresuitex", "open-source", "small-business"].every(topic => repo.topics.includes(topic)))
   check(`${repo.name} protects the default branch from deletion and force pushes`, () => {
     const rules = api(`${path}/rules/branches/${encodeURIComponent(repo.default_branch)}`)
     return ['deletion', 'non_fast_forward'].every(type => rules.some(rule => rule.type === type))

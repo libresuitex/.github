@@ -41,3 +41,7 @@ Bundles preserve Git history. Issues, pull requests, organization access, applic
 ## Feature a project
 
 In the [organization overview](https://github.com/libresuitex), choose the public view, then **Pin repositories** or **Customize pins**. Select Urban Cuts and save. Keep the featured project in the profile README linked directly to the source and demo. Check the public view after any rename.
+
+## Help people find the software
+
+Under **About → Topics**, include `libresuitex`, `open-source` and `small-business` on our public business projects. Add terms people use for the task, such as `appointment-scheduling` or `barbershop`, and the technologies actually in use. Keep the description and topic list current as the project changes.

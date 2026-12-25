@@ -19,7 +19,9 @@
 
 You can adapt the software and host it yourself. There are no software license fees. Hosting may cost extra.
 
-### Urban Cuts  ·  Working demo
+### Featured project · [Urban Cuts](https://github.com/libresuitex/urban-cuts)
+
+**Working demo** · [Run it locally](https://github.com/libresuitex/urban-cuts#run-the-demo) · [Follow development](https://github.com/libresuitex/urban-cuts/blob/main/ROADMAP.md)
 
 A customer picks a haircut, a barber and a time. At the front desk, the team sees online bookings and walk-ins on one calendar, checks GCash deposits and manages the waitlist.
 

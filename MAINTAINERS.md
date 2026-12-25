@@ -37,3 +37,7 @@ Enable secret scanning and push protection before the first project push. Keep r
 - Test a restore in an empty folder with `git clone urban-cuts.bundle review` from the dated backup directory. Run `git -C review fsck --full` and compare the latest commit with GitHub. Use `community.bundle` for this repository. Recover missing work on a new branch, never with a force push.
 
 Bundles preserve Git history. Issues, pull requests, organization access, application databases and hosted files need separate recovery plans.
+
+## Feature a project
+
+In the [organization overview](https://github.com/libresuitex), choose the public view, then **Pin repositories** or **Customize pins**. Select Urban Cuts and save. Keep the featured project in the profile README linked directly to the source and demo. Check the public view after any rename.

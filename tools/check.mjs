@@ -34,4 +34,8 @@ for (const repo of repos) {
     const rules = api(`${path}/rules/branches/${encodeURIComponent(repo.default_branch)}`)
     return ['deletion', 'non_fast_forward'].every(type => rules.some(rule => rule.type === type))
   })
+  check(`${repo.name} Dependabot alerts`, () => {
+    // A 204 has no body. A 404 can mean disabled alerts or insufficient access.
+    return api(`${path}/vulnerability-alerts`) === null
+  })
 }

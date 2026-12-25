@@ -15,3 +15,7 @@ From the root of this repository, run `node tools/check.mjs` with Node.js 22 or 
 Use an active repository ruleset on the default branch with deletion and force pushes blocked. Keep ordinary pushes available to maintainers. No mandatory second reviewer is needed. Check `git status`, review the diff and run the relevant tests first. Outside contributors use a fork and a pull request.
 
 Undo a mistake with a new revert commit. Never rewrite shared history to correct a typo. Preserve original authors and coauthor trailers.
+
+## Review dependency alerts
+
+On each new public project, enable the dependency graph and Dependabot alerts under repository security settings. Review open alerts in the Security tab. Prioritize affected runtime dependencies and document any dismissal privately. An empty alert queue and disabled alerts are different states.

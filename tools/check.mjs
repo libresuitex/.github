@@ -54,6 +54,8 @@ for (const repo of repos) {
     const settings = api(`${path}/automated-security-fixes`)
     return settings.enabled && !settings.paused
   })
+  check(`${repo.name} private vulnerability reporting`, () =>
+    api(`${path}/private-vulnerability-reporting`).enabled)
   const protection = repo.security_and_analysis
   for (const key of ['secret_scanning', 'secret_scanning_push_protection']) {
     check(`${repo.name} ${key.replaceAll('_', ' ')}`, () => {

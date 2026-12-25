@@ -45,3 +45,7 @@ In the [organization overview](https://github.com/libresuitex), choose the publi
 ## Help people find the software
 
 Under **About → Topics**, include `libresuitex`, `open-source` and `small-business` on our public business projects. Add terms people use for the task, such as `appointment-scheduling` or `barbershop`, and the technologies actually in use. Keep the description and topic list current as the project changes.
+
+## Receive security reports
+
+Enable private vulnerability reporting on each public repository. Verify that the private reporting link in its security policy opens the correct repository. Review new reports privately, confirm the impact, test the fix with fictional data and agree on public disclosure with the reporter. Use the [organization policy](SECURITY.md) as the fallback.

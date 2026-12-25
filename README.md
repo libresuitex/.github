@@ -6,7 +6,7 @@ We build free, open source software for small businesses. [Visit our organizatio
 
 [![The LibreSuiteX mark and motto](media/poster.png)](tour.md)
 
-[Explore Urban Cuts](https://github.com/libresuitex/urban-cuts) · [Take the tour](tour.md) · [Get the logo](brand) · [Suggest an idea](https://github.com/libresuitex/.github/issues/new?template=feature.yml)
+[Explore Urban Cuts](https://github.com/libresuitex/urban-cuts) · [Take the tour](tour.md) · [Brand guide and logo](brand) · [Suggest an idea](https://github.com/libresuitex/.github/issues/new?template=feature.yml)
 
 ## About this repository
 

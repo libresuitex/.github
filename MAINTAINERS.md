@@ -19,3 +19,7 @@ Undo a mistake with a new revert commit. Never rewrite shared history to correct
 ## Review dependency alerts
 
 On each new public project, enable the dependency graph and Dependabot alerts under repository security settings. Review open alerts in the Security tab. Prioritize affected runtime dependencies and document any dismissal privately. An empty alert queue and disabled alerts are different states.
+
+## Review dependency fixes
+
+Enable Dependabot security updates on each new project. These propose pull requests for eligible fixes. Inspect the dependency diff and test results before merging. If GitHub cannot propose a patch, check the advisory and test the smallest compatible update manually. Never treat a bot proposal as permission to publish a release.

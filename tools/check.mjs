@@ -38,4 +38,8 @@ for (const repo of repos) {
     // A 204 has no body. A 404 can mean disabled alerts or insufficient access.
     return api(`${path}/vulnerability-alerts`) === null
   })
+  check(`${repo.name} Dependabot security updates`, () => {
+    const settings = api(`${path}/automated-security-fixes`)
+    return settings.enabled && !settings.paused
+  })
 }

@@ -1,0 +1,30 @@
+name: Suggest an improvement
+description: Tell us what would make your work easier.
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A short example is enough. This form is public, so use made-up names and details.
+        Please leave out customer records, private links and receipts.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What task takes too much time or gets in your way?
+      description: Mention the project, or tell us about a job your business needs help with.
+      placeholder: I check three separate lists to find the next open chair.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would a better result look like?
+      placeholder: I could see the next available time for each chair in one place.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you handle this today?
+      description: An example helps us understand the steps we could simplify.

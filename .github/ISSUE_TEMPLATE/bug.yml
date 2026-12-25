@@ -1,0 +1,39 @@
+name: Report a bug
+description: Tell us what went wrong so we can try the same steps.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is public. Remove customer information, private links and credentials.
+        If a bug could expose data or bypass permissions, [send a private report](https://github.com/libresuitex/.github/security/advisories/new) instead.
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we reproduce the problem?
+      description: Start with the project or page you opened. Use a made-up example.
+      placeholder: |
+        1. Open the demo on a phone.
+        2. Tap the calendar.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include any error message after removing private details.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: What were you using?
+      description: Include the device, browser and project version or commit if known.
+      placeholder: Windows 11, Firefox, local demo

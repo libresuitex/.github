@@ -6,7 +6,7 @@ We build free, open source software for small businesses. [Visit our organizatio
 
 [![The LibreSuiteX mark and motto](media/poster.png)](tour.md)
 
-[Explore Urban Cuts](https://github.com/libresuitex/urban-cuts) · [Take the tour](tour.md) · [Get the logo](brand) · [Suggest an idea](https://github.com/libresuitex/.github/issues/new)
+[Explore Urban Cuts](https://github.com/libresuitex/urban-cuts) · [Take the tour](tour.md) · [Get the logo](brand) · [Suggest an idea](https://github.com/libresuitex/.github/issues/new?template=feature.yml)
 
 ## About this repository
 
@@ -14,7 +14,7 @@ GitHub displays [profile/README.md](profile/README.md) on the organization homep
 
 The Urban Cuts screenshots come from the [project repository](https://github.com/libresuitex/urban-cuts). Its [MIT license](media/Urban-Cuts-LICENSE.txt) is included here. The illustrations of Stockroom, Counter and Quotely show planned products.
 
-For help with an Urban Cuts booking or installation, [open an Urban Cuts issue](https://github.com/libresuitex/urban-cuts/issues/new). Please leave out customer names, payment details and private booking links.
+For help with an Urban Cuts booking or installation, [open an Urban Cuts issue](https://github.com/libresuitex/urban-cuts/issues/new/choose). Please leave out customer names, payment details and private booking links.
 
 ## Project names
 

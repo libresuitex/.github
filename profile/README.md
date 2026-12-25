@@ -46,7 +46,7 @@ A customer picks a haircut, a barber and a time. At the front desk, the team see
 
 ### What takes the most time in your shop?
 
-[**Tell us about it**](https://github.com/libresuitex/.github/issues/new?title=An%20idea%20for%20my%20shop). A short example from your workday is enough. If you’d like to test, write guides or contribute code, [start here](https://github.com/libresuitex/.github/blob/main/CONTRIBUTING.md).
+[**Tell us about it**](https://github.com/libresuitex/.github/issues/new?template=feature.yml). A short example from your workday is enough. If you’d like to test, write guides or contribute code, [start here](https://github.com/libresuitex/.github/blob/main/CONTRIBUTING.md).
 
 <p align="center">
   <a href="https://github.com/libresuitex/.github/tree/main/brand"><img alt="LibreSuiteX logo" width="44" src="https://raw.githubusercontent.com/libresuitex/.github/main/brand/libresuitex.png"></a><br>

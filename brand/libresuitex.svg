@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-370 -370 740 740" width="1024" height="1024" role="img" aria-label="LibreSuiteX">
+  <title>LibreSuiteX</title>
+
+  <g transform="rotate(0)">
+    <path fill="#78F9D4" d="M-4 -30 H-128 Q-164 -30 -188 -54 L-344 -210 Q-374 -240 -344 -270 L-265 -349 Q-235 -379 -205 -349 L-4 -148 Z"/>
+    <path fill="#029D94" d="M-188 -54 L-264 -130 H-4 V-30 H-128 Q-164 -30 -188 -54 Z"/>
+  </g>
+  <g transform="rotate(90)">
+    <path fill="#12C8A9" d="M-4 -30 H-128 Q-164 -30 -188 -54 L-344 -210 Q-374 -240 -344 -270 L-265 -349 Q-235 -379 -205 -349 L-4 -148 Z"/>
+    <path fill="#B9FFEC" d="M-188 -54 L-264 -130 H-4 V-30 H-128 Q-164 -30 -188 -54 Z"/>
+  </g>
+  <g transform="rotate(180)">
+    <path fill="#78F9D4" d="M-4 -30 H-128 Q-164 -30 -188 -54 L-344 -210 Q-374 -240 -344 -270 L-265 -349 Q-235 -379 -205 -349 L-4 -148 Z"/>
+    <path fill="#029D94" d="M-188 -54 L-264 -130 H-4 V-30 H-128 Q-164 -30 -188 -54 Z"/>
+  </g>
+  <g transform="rotate(270)">
+    <path fill="#12C8A9" d="M-4 -30 H-128 Q-164 -30 -188 -54 L-344 -210 Q-374 -240 -344 -270 L-265 -349 Q-235 -379 -205 -349 L-4 -148 Z"/>
+    <path fill="#B9FFEC" d="M-188 -54 L-264 -130 H-4 V-30 H-128 Q-164 -30 -188 -54 Z"/>
+  </g>
+</svg>

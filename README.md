@@ -21,3 +21,5 @@ For help with an Urban Cuts booking or installation, [open an Urban Cuts issue](
 Use short lowercase names with words separated by a hyphen, such as [urban-cuts](https://github.com/libresuitex/urban-cuts). Keep the product name in the README. The special `.github` repository holds shared files.
 
 In the GitHub description, say who the product serves and what it helps them do. Keep setup details in the README. When renaming a project, update links in both repositories and verify the original commits and redirects before announcing the change.
+
+[Maintainer checks](MAINTAINERS.md)

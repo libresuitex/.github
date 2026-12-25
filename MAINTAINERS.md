@@ -27,3 +27,13 @@ Enable Dependabot security updates on each new project. These propose pull reque
 ## Keep secrets out of Git
 
 Enable secret scanning and push protection before the first project push. Keep real credentials in private settings. Use invented examples in tests and guides. When a push is blocked, inspect the flagged change locally. Revoke and replace any exposed secret before removing it. Avoid posting the credential in a report or bypassing the block.
+
+## Recovery and continuity
+
+- Keep a second sign-in method and store [recovery codes](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication-recovery-methods) away from your primary device. Confirm access to the recovery email. Never store account recovery material in Git.
+- If locked out, use a backup method or a recovery code, then review active sessions, keys and devices. Replace used or exposed recovery codes. For a lost device, use [GitHub account recovery](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/recovering-your-account-if-you-lose-your-2fa-credentials).
+- A sole owner can work independently. Only appoint another owner after choosing someone trusted and confirming their account is protected. Invite regular contributors with project permissions instead of owner access.
+- Before a transfer or major change, run `node tools/backup.mjs` with Git and Node installed. It saves verified branch and tag bundles for Urban Cuts and this repository in `LibreSuiteX-backups` under your home directory. Keep a private copy on another device. Add new projects to the script as they launch.
+- Test a restore in an empty folder with `git clone urban-cuts.bundle review` from the dated backup directory. Run `git -C review fsck --full` and compare the latest commit with GitHub. Use `community.bundle` for this repository. Recover missing work on a new branch, never with a force push.
+
+Bundles preserve Git history. Issues, pull requests, organization access, application databases and hosted files need separate recovery plans.

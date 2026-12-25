@@ -5,6 +5,7 @@ const org = 'libresuitex'
 function api(path, ...flags) {
   const result = execFileSync('gh', ['api', '--hostname', 'github.com', path, ...flags], {
     encoding: 'utf8',
+    maxBuffer: 8 * 1024 * 1024,
     stdio: ['ignore', 'pipe', 'pipe'],
   })
   return result.trim() ? JSON.parse(result) : null
@@ -25,8 +26,17 @@ function check(name, test) {
 check('Organization requires two-factor authentication', () =>
   api(`orgs/${org}`).two_factor_requirement_enabled)
 
-const repos = api(`orgs/${org}/repos?type=public&per_page=100`, '--paginate', '--slurp')
-  .flat().filter(repo => !repo.archived)
+const repos = []
+try {
+  for (let page = 1; ; page++) {
+    const batch = api(`orgs/${org}/repos?type=public&per_page=100&page=${page}`)
+    repos.push(...batch.filter(repo => !repo.archived))
+    if (batch.length < 100) break
+  }
+} catch {
+  console.error('UNKNOWN  Cannot list repositories. Check gh auth status and try again.')
+  process.exit(1)
+}
 if (!repos.length) throw new Error('No active public projects found')
 for (const repo of repos) {
   const path = `repos/${repo.full_name}`

@@ -2,7 +2,7 @@
 
 If you can see another customer's information, access an account without permission or find an exposed credential, stop and send a private report. Keep details out of public issues, discussions and pull requests.
 
-- **Urban Cuts** · [Send a private report](https://github.com/libresuitex/urban-cuts/security/advisories/new)
+- **LibreBarber** · [Send a private report](https://github.com/libresuitex/librebarber/security/advisories/new)
 - **Other LibreSuiteX projects** · Choose **Security → Report a vulnerability** in the affected repository. If that option is missing, [contact the organization privately](https://github.com/libresuitex/.github/security/advisories/new) and include the project name.
 
 ## What to include

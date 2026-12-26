@@ -4,7 +4,7 @@ import { mkdtempSync, mkdirSync, rmSync } from 'node:fs'
 import { homedir, tmpdir } from 'node:os'
 import { join } from 'node:path'
 
-const projects = ['urban-cuts', '.github']
+const projects = ['librebarber', '.github']
 const home = join(homedir(), 'LibreSuiteX-backups')
 mkdirSync(home, { recursive: true, mode: 0o700 })
 const dest = mkdtempSync(join(home, new Date().toISOString().slice(0, 10) + '-'))

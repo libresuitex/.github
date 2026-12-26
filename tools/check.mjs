@@ -65,7 +65,7 @@ for (const repo of repos) {
   }
 }
 
-check('Urban Cuts appears in the public pins', () => {
+check('LibreBarber appears in the public pins', () => {
   const query = `query {
     organization(login: "libresuitex") {
       pinnedItems(first: 6, types: REPOSITORY) {
@@ -75,5 +75,5 @@ check('Urban Cuts appears in the public pins', () => {
   }`
   const result = api('graphql', '-f', 'query=' + query)
   return result.data.organization.pinnedItems.nodes.some(
-    item => item.nameWithOwner === org + '/urban-cuts')
+    item => item.nameWithOwner === org + '/librebarber')
 })

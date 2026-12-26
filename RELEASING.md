@@ -18,7 +18,7 @@ Use a suffix such as `-rc.1` for an approved test release. Mark it as a prerelea
 
 1. Review changes since the last release. Group the notes under **Added**, **Changed**, **Fixed**, **Security** and **Upgrade steps** as needed. Credit contributors and link relevant issues. Coordinate security disclosures privately.
 2. Test the exact commit from a clean checkout. Check fresh setup, upgrade from the last supported version if any, backups and recovery. Document any irreversible migrations and required configuration. Check the license, credits and artifacts for errors or private data.
-3. For Urban Cuts, run the [CI workflow](https://github.com/libresuitex/urban-cuts/actions/workflows/ci.yml) on that commit. Check the build, database tests, browser flows and repeat demo startup on Windows, macOS and Linux. Follow the [project changelog](https://github.com/libresuitex/urban-cuts/blob/main/CHANGELOG.md) for migration notes.
+3. For LibreBarber, run the [CI workflow](https://github.com/libresuitex/librebarber/actions/workflows/ci.yml) on that commit. Check the build, database tests, browser flows and repeat demo startup on Windows, macOS and Linux. Follow the [project changelog](https://github.com/libresuitex/librebarber/blob/main/CHANGELOG.md) for migration notes.
 4. Confirm the repository, version, commit and release notes with the owner. A solo owner can review and approve their own work. Stop here until publication is explicitly approved.
 
 ## After approval

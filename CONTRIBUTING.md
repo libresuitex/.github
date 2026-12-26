@@ -4,7 +4,7 @@ You can help without writing code. Tell us which step took too long in your shop
 
 ## Choose a project
 
-- **Urban Cuts** · [Try the demo](https://github.com/libresuitex/urban-cuts#run-the-demo) or [read its development guide](https://github.com/libresuitex/urban-cuts/blob/main/CONTRIBUTING.md).
+- **LibreBarber** · [Try the demo](https://github.com/libresuitex/librebarber#run-the-demo) or [read its development guide](https://github.com/libresuitex/librebarber/blob/main/CONTRIBUTING.md).
 - **LibreSuiteX** · [Suggest a new tool or report a profile problem](https://github.com/libresuitex/.github/issues/new/choose).
 - **Other projects** · Open the Issues tab in the affected repository. Search for an existing report first.
 
